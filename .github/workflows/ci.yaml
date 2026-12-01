@@ -25,8 +25,8 @@ jobs:
           php-version: '8.4'
           coverage: none
           tools: cs2pr, composer
-      - run: composer --working-dir=tools/php-cs-fixer install
-      - run: tools/php-cs-fixer/vendor/bin/php-cs-fixer fix --diff --dry-run --format=checkstyle | cs2pr
+      - run: composer update --prefer-dist --no-interaction
+      - run: vendor/bin/php-cs-fixer fix --diff --dry-run --format=checkstyle | cs2pr
 
   phpstan:
     runs-on: ubuntu-latest

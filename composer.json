@@ -23,7 +23,8 @@
         "phpunit/phpunit": "^9.6.21 || ^10.5.58 || ^11.5.43 || ^12.4.2",
         "phpstan/phpstan": "^2.1.31",
         "phpstan/phpstan-deprecation-rules": "^2.0.3",
-        "phpstan/phpstan-strict-rules": "^2.0.7"
+        "phpstan/phpstan-strict-rules": "^2.0.7",
+        "friendsofphp/php-cs-fixer": "^3.95"
     },
     "autoload-dev": {
         "psr-4": { "League\\ISO3166\\": "tests" }
@@ -31,8 +32,8 @@
     "scripts": {
         "test": "vendor/bin/phpunit",
         "phpstan": "vendor/bin/phpstan",
-        "php-cs-fixer": "tools/php-cs-fixer/vendor/bin/php-cs-fixer fix --dry-run --diff",
-        "php-cs-fixer-fix": "tools/php-cs-fixer/vendor/bin/php-cs-fixer fix"
+        "php-cs-fixer": "vendor/bin/php-cs-fixer fix --dry-run --diff",
+        "php-cs-fixer-fix": "vendor/bin/php-cs-fixer fix"
     },
     "extra": {
         "branch-alias": {
