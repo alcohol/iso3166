@@ -5,7 +5,7 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 
 ## [unreleased]
 
-* See [unreleased].
+* Changed: php-cs-fixer is now a regular dev dependency instead of an isolated install in `tools/`
 
 ## [4.7.1] - 2026-11-02
 
